@@ -2,18 +2,9 @@
 
 ### Where Interfaces Meet Abstraction.
 
-\<div align="center">
+![Animated Header](https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=25&duration=2500&pause=900&color=A78BFA&center=true&vCenter=true&width=800&lines=DESIGN.+ABSTRACT.+IMPLEMENT.;Java+Interfaces+%26+Abstract+Classes;One+Contract.+Multiple+Implementations.;Turning+OOP+Concepts+Into+Real+Systems)
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=25&duration=2500&pause=900&color=A78BFA&center=true&vCenter=true&width=800&lines=DESIGN.+ABSTRACT.+IMPLEMENT.;Java+Interfaces+%26+Abstract+Classes;One+Contract.+Multiple+Implementations.;Turning+OOP+Concepts+Into+Real+Systems](https://readme-typing-svg.demolab.com?font=Orbitron\&weight=700\&size=25\&duration=2500\&pause=900\&color=A78BFA\&center=true\&vCenter=true\&width=800\&lines=DESIGN.+ABSTRACT.+IMPLEMENT.;Java+Interfaces+%26+Abstract+Classes;One+Contract.+Multiple+Implementations.;Turning+OOP+Concepts+Into+Real+Systems)" alt="Animated introduction" />
-
-\<br/>
-
-\<img src="[https://img.shields.io/badge/LANGUAGE-JAVA-orange?style=for-the-badge&logo=openjdk&logoColor=white](https://img.shields.io/badge/LANGUAGE-JAVA-orange?style=for-the-badge\&logo=openjdk\&logoColor=white)" alt="Java"/>
-\<img src="[https://img.shields.io/badge/CONCEPT-INTERFACES-8B5CF6?style=for-the-badge](https://img.shields.io/badge/CONCEPT-INTERFACES-8B5CF6?style=for-the-badge)" alt="Interfaces"/>
-\<img src="[https://img.shields.io/badge/CONCEPT-ABSTRACTION-06B6D4?style=for-the-badge](https://img.shields.io/badge/CONCEPT-ABSTRACTION-06B6D4?style=for-the-badge)" alt="Abstraction"/>
-\<img src="[https://img.shields.io/badge/LEVEL-BEGINNER%20%2F%20INTERMEDIATE-22C55E?style=for-the-badge](https://img.shields.io/badge/LEVEL-BEGINNER%20%2F%20INTERMEDIATE-22C55E?style=for-the-badge)" alt="Level"/>
-
-\</div>
+![Java](https://img.shields.io/badge/LANGUAGE-JAVA-orange?style=for-the-badge&logo=openjdk&logoColor=white) ![Interfaces](https://img.shields.io/badge/CONCEPT-INTERFACES-8B5CF6?style=for-the-badge) ![Abstraction](https://img.shields.io/badge/CONCEPT-ABSTRACTION-06B6D4?style=for-the-badge) ![Level](https://img.shields.io/badge/LEVEL-BEGINNER%20%2F%20INTERMEDIATE-22C55E?style=for-the-badge)
 
 ---
 
@@ -21,18 +12,18 @@
 
 **POLYMORPHIX** explores two essential object-oriented programming concepts: **Interfaces and Abstract Classes**.
 
-Through four practical Java applications, this repository demonstrates how common structures can support different implementations.
+This repository demonstrates these concepts through four practical Java applications involving geometric calculations, banking transactions, and library management.
 
 > One common contract. Different implementations. Structured object-oriented design.
 
 ## ◈ 02 — SYSTEM MODULES
 
-| Module                   | OOP Concept    | Implementation              |
-| ------------------------ | -------------- | --------------------------- |
-| Shape Area Calculator    | Interface      | Square, Circle, Rectangle   |
-| Bank Account System      | Interface      | Savings, Current            |
+| Module | Concept | Implementation |
+|---|---|---|
+| Shape Area Calculator | Interface | Square, Circle, Rectangle |
+| Bank Account System | Interface | Savings, Current |
 | Shape Calculation System | Abstract Class | Circle, Rectangle, Triangle |
-| Library Management       | Abstract Class | Book, Magazine, DVD         |
+| Library Management | Abstract Class | Book, Magazine, DVD |
 
 ---
 
@@ -284,23 +275,21 @@ POLYMORPHIX/
 
 ## ◈ 08 — OOP CONCEPTS EXPLORED
 
-| Concept              | Application                        |
-| -------------------- | ---------------------------------- |
-| Interface            | Common method contracts            |
-| `implements`         | Interface implementation           |
-| Abstract Class       | Common structure                   |
-| Inheritance          | Extending parent classes           |
-| Method Overriding    | Subclass-specific behaviour        |
+| Concept | Practical Learning |
+|---|---|
+| Interface | Defining common method contracts |
+| `implements` | Interface implementation |
+| Abstract Class | Defining shared structure |
+| Inheritance | Extending parent classes |
+| Method Overriding | Subclass-specific behaviour |
 | Runtime Polymorphism | Parent references to child objects |
-| Encapsulation        | Private data members               |
+| Encapsulation | Private data members |
 
 ---
 
 ## ◈ 09 — EXECUTION
 
 Make sure Java JDK is installed.
-
-Example:
 
 ```bash
 javac ShapeAreaDemo.java
@@ -313,11 +302,10 @@ Run each program from its respective folder using its public class name.
 
 ## ◈ 10 — TECHNOLOGY STACK
 
-\<div align="center">
-
-\<img src="[https://skillicons.dev/icons?i=java,vscode,git,github](https://skillicons.dev/icons?i=java,vscode,git,github)" alt="Technology stack"/>
-
-\</div>
+![Java](https://skillicons.dev/icons?i=java)
+![VS Code](https://skillicons.dev/icons?i=vscode)
+![Git](https://skillicons.dev/icons?i=git)
+![GitHub](https://skillicons.dev/icons?i=github)
 
 - **Language:** Java
 - **IDE:** Visual Studio Code
@@ -328,20 +316,14 @@ Run each program from its respective folder using its public class name.
 
 ## ◈ ABOUT THE DEVELOPER
 
-\<div align="center">
-
 ### HANSIKA B. M
 
 Computer Science and Engineering Student
 
 Building practical programming foundations through structured problem-solving and object-oriented design.
 
-\<a href="[https://github.com/Hansikamanikandan](https://github.com/Hansikamanikandan)"> \<img src="[https://img.shields.io/badge/GitHub-Hansikamanikandan-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Hansikamanikandan-181717?style=for-the-badge\&logo=github)" alt="GitHub profile"/> \</a>
+[![GitHub](https://img.shields.io/badge/GitHub-Hansikamanikandan-181717?style=for-the-badge&logo=github)](https://github.com/Hansikamanikandan)
 
-\<br/>\<br/>
-
-\<img src="[https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=18&duration=3000&pause=1000&color=06B6D4&center=true&vCenter=true&width=650&lines=ABSTRACTION+REDUCES+COMPLEXITY.;INTERFACES+DEFINE+POSSIBILITIES.;POLYMORPHISM+MULTIPLIES+FLEXIBILITY](https://readme-typing-svg.demolab.com?font=Orbitron\&weight=600\&size=18\&duration=3000\&pause=1000\&color=06B6D4\&center=true\&vCenter=true\&width=650\&lines=ABSTRACTION+REDUCES+COMPLEXITY.;INTERFACES+DEFINE+POSSIBILITIES.;POLYMORPHISM+MULTIPLIES+FLEXIBILITY)" alt="Animated closing message"/>
+![Closing Animation](https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=18&duration=3000&pause=1000&color=06B6D4&center=true&vCenter=true&width=650&lines=ABSTRACTION+REDUCES+COMPLEXITY.;INTERFACES+DEFINE+POSSIBILITIES.;POLYMORPHISM+MULTIPLIES+FLEXIBILITY)
 
 **POLYMORPHIX — Structure the logic. Simplify the complexity.**
-
-\</div>
